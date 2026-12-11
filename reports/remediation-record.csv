@@ -1,0 +1,2 @@
+﻿"Original Vulnerability","Affected Package","Fix Applied","Updated Version","Verification Result","Remaining Risk"
+"5 lodash advisories (GHSA-35jh-r3h4-6jhm, GHSA-p6mc-m468-83gw, GHSA-29mw-wpgm-hmr9, GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg); package rated high","lodash 4.17.15 (test-vulnerable-app)","npm audit fix (no --force)","4.18.1","npm audit: 0 vulnerabilities; _.chunk test passed","No known advisories on scan date; unknown or future flaws remain possible"

@@ -1,0 +1,6 @@
+﻿audited 65 packages in 4s
+
+65 packages have verified registry signatures
+
+6 packages have verified attestations
+
